@@ -1,8 +1,9 @@
 public class Calculator {
+		//Mutat variabila Bonus pentru a devenit constanta a clasei
+		private static final int BONUS=5;
+	
 		//Calculeaza suma a doua numere
-		public int aduna(nt a, int b) {
-				// Temporar, adunam si un bonus hardcodat
-				int BONUS = 5;
+		public int aduna(int a, int b) {
 				return a + b + BONUS;
 		}
 		
